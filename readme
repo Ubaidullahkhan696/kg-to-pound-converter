@@ -1,0 +1,71 @@
+Weight Converter (KG to Pound)
+
+The Weight Converter is a simple and interactive web application built using HTML, CSS, and JavaScript. It allows users to convert weight values from kilograms (KG) to pounds (lb) instantly as they type.
+
+
+#-------------------------------------------------------------------
+
+✨ Features
+
+Real-time weight conversion
+
+Clean and minimal user interface
+
+Accurate KG to Pound calculation
+
+Beginner-friendly JavaScript logic
+
+#-------------------------------------------------------------------
+
+🛠️ Technologies Used
+
+HTML5 – Structure
+
+CSS3 – Styling and layout
+
+JavaScript (Vanilla) – Real-time calculations and DOM manipulation
+
+
+#-------------------------------------------------------------------
+
+🚀 How It Works
+
+User enters weight in kilograms
+
+JavaScript listens to the input event
+
+The value is converted using the standard formula
+
+Converted weight in pounds is displayed instantly
+
+Formula used:
+1 KG = 2.20462 Pounds
+
+
+#-------------------------------------------------------------------
+
+📂 Project Structure
+├── index.html
+├── index.css
+├── index.js
+
+
+#-------------------------------------------------------------------
+
+▶️ Usage
+
+Clone or download the repository
+
+Open index.html in any modern browser
+
+Enter weight in KG to see the result in pounds
+
+#-------------------------------------------------------------------
+
+📌 Use Cases
+
+Learning real-time input handling in JavaScript
+
+Practicing DOM manipulation
+
+Beginner-friendly conversion tool
